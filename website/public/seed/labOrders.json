@@ -1,0 +1,84 @@
+[
+  {
+    "id": "lab1",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "appointmentId": "ap6",
+    "test": "OPG X-ray",
+    "status": "ORDERED",
+    "orderedAt": "{{day:-10}}T20:00:00+06:00"
+  },
+  {
+    "id": "lab2",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "appointmentId": "ap12",
+    "test": "CBC (blood)",
+    "status": "SAMPLE_COLLECTED",
+    "orderedAt": "{{day:-8}}T11:00:00+06:00"
+  },
+  {
+    "id": "lab3",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "appointmentId": "ap18",
+    "test": "HbA1c",
+    "status": "IN_PROGRESS",
+    "orderedAt": "{{day:-6}}T12:30:00+06:00"
+  },
+  {
+    "id": "lab4",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "appointmentId": "ap24",
+    "test": "OPG X-ray",
+    "status": "REPORT_UPLOADED",
+    "orderedAt": "{{day:-4}}T17:00:00+06:00",
+    "reports": [
+      {
+        "name": "OPG-X-ray-report.pdf",
+        "size": 182000,
+        "notes": "No significant abnormality",
+        "at": "{{day:-4}}T17:00:00+06:00",
+        "version": 1
+      }
+    ],
+    "report": {
+      "name": "OPG-X-ray-report.pdf",
+      "size": 182000,
+      "notes": "No significant abnormality",
+      "at": "{{day:-4}}T17:00:00+06:00",
+      "version": 1
+    }
+  },
+  {
+    "id": "lab5",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "appointmentId": "ap30",
+    "test": "CBC (blood)",
+    "status": "REVIEWED",
+    "orderedAt": "{{day:-2}}T18:30:00+06:00",
+    "reports": [
+      {
+        "name": "CBC-blood--report.pdf",
+        "size": 182000,
+        "notes": "No significant abnormality",
+        "at": "{{day:-2}}T18:30:00+06:00",
+        "version": 1
+      }
+    ],
+    "report": {
+      "name": "CBC-blood--report.pdf",
+      "size": 182000,
+      "notes": "No significant abnormality",
+      "at": "{{day:-2}}T18:30:00+06:00",
+      "version": 1
+    },
+    "review": {
+      "by": "Dr. Mabsur Samad Chowdhury",
+      "comments": "Reviewed. Proceed with the plan.",
+      "at": "{{day:-2}}T18:30:00+06:00"
+    }
+  }
+]

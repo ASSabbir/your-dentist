@@ -1,0 +1,80 @@
+// Storage keys, reset lists and default values for the demo data.
+// ===== Sample data lives in public/seed/<key>.json (edit freely; see public/seed/README.txt). =====
+export const ALL_KEYS = [
+  'branches',
+  'doctors',
+  'schedule',
+  'services',
+  'users',
+  'labTests',
+  'medicines',
+  'settings',
+  'exceptions',
+  'closings',
+  'rxTemplates',
+  'otps',
+  'readmarks',
+  'patients',
+  'appointments',
+  'invoices',
+  'payments',
+  'records',
+  'prescriptions',
+  'labOrders',
+  'notifications',
+  'messages',
+  'voidRequests',
+  'audit',
+  'accounts',
+  'meta',
+  'labFiles',
+  'resets',
+  'mailbox',
+  'scans',
+];
+
+export const RESET_KEYS = [
+  'patients',
+  'appointments',
+  'invoices',
+  'payments',
+  'records',
+  'prescriptions',
+  'labOrders',
+  'notifications',
+  'messages',
+  'voidRequests',
+  'audit',
+  'accounts',
+  'meta',
+  'closings',
+  'exceptions',
+  'rxTemplates',
+  'otps',
+  'labFiles',
+  'resets',
+  'mailbox',
+  'scans',
+];
+
+const DEFAULTS = {
+  labFiles: {},
+  meta: { billNo: 694, patientSeq: 0 },
+  readmarks: {},
+  schedule: {
+    slotMinutes: 30,
+    shifts: [
+      ['10:30', '13:30'],
+      ['16:30', '21:00'],
+    ],
+    offDays: [5],
+  },
+  settings: {
+    cancelCutoffHours: 2,
+    patientRecordFields: ['diagnosis', 'treatment_plan'],
+    showPublicPrices: false,
+    whatsapp: '',
+  },
+};
+
+export const EMPTY = (k) => structuredClone(k in DEFAULTS ? DEFAULTS[k] : []);

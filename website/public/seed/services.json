@@ -1,0 +1,26 @@
+[
+  {
+    "id": "s1",
+    "name": "Extraction",
+    "price": 6000,
+    "description": "Safe removal of damaged or problem teeth, with local anaesthesia."
+  },
+  {
+    "id": "s2",
+    "name": "Scaling & Polishing",
+    "price": 2500,
+    "description": "Professional cleaning to remove plaque and tartar."
+  },
+  {
+    "id": "s3",
+    "name": "Root Canal Treatment",
+    "price": 8000,
+    "description": "Saves an infected tooth by treating the nerve canal."
+  },
+  {
+    "id": "s4",
+    "name": "Consultation",
+    "price": 1000,
+    "description": "Examination and a clear treatment plan."
+  }
+]

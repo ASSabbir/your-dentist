@@ -1,0 +1,26 @@
+[
+  {
+    "id": "au1",
+    "actor": "Front Desk (Banani)",
+    "action": "payment",
+    "entity": "invoice",
+    "entityId": "inv37",
+    "at": "{{ago:1}}"
+  },
+  {
+    "id": "au2",
+    "actor": "Admin",
+    "action": "update",
+    "entity": "schedule",
+    "entityId": "weekly",
+    "at": "{{ago:20}}"
+  },
+  {
+    "id": "au3",
+    "actor": "Dr. Mabsur",
+    "action": "status COMPLETED",
+    "entity": "appointment",
+    "entityId": "ap1",
+    "at": "{{ago:26}}"
+  }
+]

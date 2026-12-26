@@ -1,0 +1,17 @@
+[
+  {
+    "id": "t1",
+    "name": "OPG X-ray",
+    "active": true
+  },
+  {
+    "id": "t2",
+    "name": "CBC (blood)",
+    "active": true
+  },
+  {
+    "id": "t3",
+    "name": "HbA1c",
+    "active": true
+  }
+]

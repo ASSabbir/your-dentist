@@ -1,0 +1,9 @@
+{
+  "cancelCutoffHours": 2,
+  "patientRecordFields": [
+    "diagnosis",
+    "treatment_plan"
+  ],
+  "showPublicPrices": false,
+  "whatsapp": ""
+}

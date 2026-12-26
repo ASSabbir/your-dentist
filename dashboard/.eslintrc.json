@@ -1,0 +1,22 @@
+{
+  "root": true,
+  "parserOptions": { "ecmaVersion": 2022, "sourceType": "module", "ecmaFeatures": { "jsx": true } },
+  "env": { "browser": true, "node": true, "es2022": true },
+  "plugins": ["react", "react-hooks", "import"],
+  "settings": {
+    "react": { "version": "18" },
+    "import/resolver": { "alias": { "map": [["@", "."]], "extensions": [".js", ".jsx", ".mjs"] } }
+  },
+  "rules": {
+    "no-undef": "error",
+    "no-unused-vars": ["warn", { "args": "none", "ignoreRestSiblings": true }],
+    "react/jsx-no-undef": "error",
+    "react/jsx-uses-vars": "error",
+    "react/jsx-uses-react": "off",
+    "react-hooks/rules-of-hooks": "error",
+    "import/named": "error",
+    "import/default": "error",
+    "import/no-unresolved": "error",
+    "import/no-duplicates": "warn"
+  }
+}

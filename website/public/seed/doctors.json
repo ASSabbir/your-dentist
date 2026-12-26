@@ -1,0 +1,70 @@
+[
+ {
+  "id": "d1",
+  "name": "Dr. Mabsur Samad Choudhury",
+  "degrees": "BDS (Dhaka)",
+  "designation": "Dental Surgeon",
+  "bmdc": "830",
+  "branches": [
+   "br-bn",
+   "br-dh"
+  ],
+  "active": true
+ },
+ {
+  "id": "d2",
+  "name": "Dr. Naima Sharmeen",
+  "degrees": "BDS, BCS",
+  "designation": "Senior Lecturer\nBangladesh Dental College",
+  "bmdc": "809",
+  "branches": [
+   "br-bn"
+  ],
+  "active": true
+ },
+ {
+  "id": "d3",
+  "name": "Professor Dr. Sharifa Begum",
+  "degrees": "BDS, MS, FICD",
+  "designation": "Professor of Endodontics\nBangladesh",
+  "bmdc": "944",
+  "branches": [
+   "br-dh"
+  ],
+  "active": true
+ },
+ {
+  "id": "d4",
+  "name": "Dr. Md. Kamruzzaman ( kamrul)",
+  "degrees": "FCPS (Orthodontics)\nBDS ( Dhaka Dental College)",
+  "designation": "Special Trained in Fixed Braces\nConsultant Orthodontist",
+  "bmdc": "2020",
+  "branches": [
+   "br-bn",
+   "br-dh"
+  ],
+  "active": true
+ },
+ {
+  "id": "d5",
+  "name": "Asst. Prof. Dr. Shehab Monirul Haque",
+  "degrees": "BDS, MS (Prosthodontics)",
+  "designation": "Head of the Dept. Prosthodontics\nUdayan Dental College, Rajshahi\nFMR (India), CAD CAM (Japan)\nImplants guided FMR (Nepal)",
+  "bmdc": "",
+  "branches": [
+   "br-dh"
+  ],
+  "active": true
+ },
+ {
+  "id": "d6",
+  "name": "Dr. Jummatul Shumaiya",
+  "degrees": "BDS (DU)",
+  "designation": "Oral & Dental Surgeon",
+  "bmdc": "9488",
+  "branches": [
+   "br-bn"
+  ],
+  "active": true
+ }
+]

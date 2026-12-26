@@ -1,0 +1,13 @@
+[
+ {
+  "id": "acc-demo",
+  "phone": "01712013579",
+  "passHash": null,
+  "demo": true,
+  "patientId": "p1",
+  "failed": 0,
+  "lockedUntil": null,
+  "createdAt": "{{ago:0}}",
+  "email": "rina@example.com"
+ }
+]

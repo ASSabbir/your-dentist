@@ -1,0 +1,816 @@
+[
+  {
+    "id": "inv1",
+    "billNo": 694,
+    "appointmentId": "ap1",
+    "patientId": "p2",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:-11@12:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv2",
+    "billNo": 695,
+    "appointmentId": "ap2",
+    "patientId": "p3",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:-11@19:00}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 8000,
+    "due": 0,
+    "status": "PAID",
+    "words": "EIGHT THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv3",
+    "billNo": 696,
+    "appointmentId": "ap3",
+    "patientId": "p4",
+    "doctorId": "d4",
+    "branchId": "br-dh",
+    "date": "{{at:-11@12:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv4",
+    "billNo": 697,
+    "appointmentId": "ap4",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "branchId": "br-dh",
+    "date": "{{at:-10@19:30}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv5",
+    "billNo": 698,
+    "appointmentId": "ap5",
+    "patientId": "p6",
+    "doctorId": "d6",
+    "branchId": "br-bn",
+    "date": "{{at:-10@13:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 1250,
+    "due": 1250,
+    "status": "PARTIAL",
+    "words": "ONE THOUSAND TWO HUNDRED FIFTY TAKA ONLY"
+  },
+  {
+    "id": "inv6",
+    "billNo": 699,
+    "appointmentId": "ap6",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:-10@20:00}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 8000,
+    "due": 0,
+    "status": "PAID",
+    "words": "EIGHT THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv7",
+    "billNo": 700,
+    "appointmentId": "ap7",
+    "patientId": "p8",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:-9@16:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv8",
+    "billNo": 701,
+    "appointmentId": "ap8",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:-9@20:30}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv9",
+    "billNo": 702,
+    "appointmentId": "ap9",
+    "patientId": "p10",
+    "doctorId": "d4",
+    "branchId": "br-dh",
+    "date": "{{at:-9@17:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 0,
+    "due": 2500,
+    "status": "DUE",
+    "words": "ZERO TAKA ONLY"
+  },
+  {
+    "id": "inv10",
+    "billNo": 703,
+    "appointmentId": "ap10",
+    "patientId": "p11",
+    "doctorId": "d5",
+    "branchId": "br-dh",
+    "date": "{{at:-8@10:30}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 4000,
+    "due": 4000,
+    "status": "PARTIAL",
+    "words": "FOUR THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv11",
+    "billNo": 704,
+    "appointmentId": "ap12",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:-8@11:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv12",
+    "billNo": 705,
+    "appointmentId": "ap14",
+    "patientId": "p3",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:-7@11:30}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 8000,
+    "due": 0,
+    "status": "PAID",
+    "words": "EIGHT THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv13",
+    "billNo": 706,
+    "appointmentId": "ap15",
+    "patientId": "p4",
+    "doctorId": "d4",
+    "branchId": "br-dh",
+    "date": "{{at:-7@18:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 500,
+    "due": 500,
+    "status": "PARTIAL",
+    "words": "FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv14",
+    "billNo": 707,
+    "appointmentId": "ap16",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "branchId": "br-dh",
+    "date": "{{at:-6@12:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv15",
+    "billNo": 708,
+    "appointmentId": "ap17",
+    "patientId": "p6",
+    "doctorId": "d6",
+    "branchId": "br-bn",
+    "date": "{{at:-6@19:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv16",
+    "billNo": 709,
+    "appointmentId": "ap18",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:-6@12:30}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 0,
+    "due": 8000,
+    "status": "DUE",
+    "words": "ZERO TAKA ONLY"
+  },
+  {
+    "id": "inv17",
+    "billNo": 710,
+    "appointmentId": "ap19",
+    "patientId": "p8",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:-5@19:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv18",
+    "billNo": 711,
+    "appointmentId": "ap20",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:-5@13:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 3000,
+    "due": 3000,
+    "status": "PARTIAL",
+    "words": "THREE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv19",
+    "billNo": 712,
+    "appointmentId": "ap21",
+    "patientId": "p10",
+    "doctorId": "d4",
+    "branchId": "br-dh",
+    "date": "{{at:-5@20:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv20",
+    "billNo": 713,
+    "appointmentId": "ap23",
+    "patientId": "p12",
+    "doctorId": "d6",
+    "branchId": "br-bn",
+    "date": "{{at:-4@20:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv21",
+    "billNo": 714,
+    "appointmentId": "ap24",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:-4@17:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv22",
+    "billNo": 715,
+    "appointmentId": "ap25",
+    "patientId": "p2",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:-3@10:30}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 1250,
+    "due": 1250,
+    "status": "PARTIAL",
+    "words": "ONE THOUSAND TWO HUNDRED FIFTY TAKA ONLY"
+  },
+  {
+    "id": "inv23",
+    "billNo": 716,
+    "appointmentId": "ap27",
+    "patientId": "p4",
+    "doctorId": "d4",
+    "branchId": "br-dh",
+    "date": "{{at:-3@11:00}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 0,
+    "due": 1000,
+    "status": "DUE",
+    "words": "ZERO TAKA ONLY"
+  },
+  {
+    "id": "inv24",
+    "billNo": 717,
+    "appointmentId": "ap28",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "branchId": "br-dh",
+    "date": "{{at:-2@18:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv25",
+    "billNo": 718,
+    "appointmentId": "ap29",
+    "patientId": "p6",
+    "doctorId": "d6",
+    "branchId": "br-bn",
+    "date": "{{at:-2@11:30}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv26",
+    "billNo": 719,
+    "appointmentId": "ap30",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:-2@18:30}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 4000,
+    "due": 4000,
+    "status": "PARTIAL",
+    "words": "FOUR THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv27",
+    "billNo": 720,
+    "appointmentId": "ap31",
+    "patientId": "p8",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:-1@12:00}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv28",
+    "billNo": 721,
+    "appointmentId": "ap32",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:-1@19:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv29",
+    "billNo": 722,
+    "appointmentId": "ap34",
+    "patientId": "p8",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:0@10:30}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv30",
+    "billNo": 723,
+    "appointmentId": "ap35",
+    "patientId": "p2",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:0@11:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv31",
+    "billNo": 724,
+    "appointmentId": "ap36",
+    "patientId": "p3",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:0@11:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv32",
+    "billNo": 725,
+    "appointmentId": "ap37",
+    "patientId": "p4",
+    "doctorId": "d2",
+    "branchId": "br-bn",
+    "date": "{{at:0@12:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv33",
+    "billNo": 726,
+    "appointmentId": "ap38",
+    "patientId": "p5",
+    "doctorId": "d4",
+    "branchId": "br-bn",
+    "date": "{{at:0@12:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv34",
+    "billNo": 727,
+    "appointmentId": "ap39",
+    "patientId": "p6",
+    "doctorId": "d6",
+    "branchId": "br-bn",
+    "date": "{{at:0@17:00}}",
+    "items": [
+      {
+        "name": "Scaling & Polishing",
+        "rate": 2500,
+        "qty": 1,
+        "amount": 2500
+      }
+    ],
+    "total": 2500,
+    "paid": 2500,
+    "due": 0,
+    "status": "PAID",
+    "words": "TWO THOUSAND FIVE HUNDRED TAKA ONLY"
+  },
+  {
+    "id": "inv35",
+    "billNo": 728,
+    "appointmentId": "ap40",
+    "patientId": "p7",
+    "doctorId": "d3",
+    "branchId": "br-dh",
+    "date": "{{at:0@17:30}}",
+    "items": [
+      {
+        "name": "Root Canal Treatment",
+        "rate": 8000,
+        "qty": 1,
+        "amount": 8000
+      }
+    ],
+    "total": 8000,
+    "paid": 4000,
+    "due": 4000,
+    "status": "PARTIAL",
+    "words": "FOUR THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv36",
+    "billNo": 729,
+    "appointmentId": "ap41",
+    "patientId": "p9",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:0@18:00}}",
+    "items": [
+      {
+        "name": "Extraction",
+        "rate": 6000,
+        "qty": 1,
+        "amount": 6000
+      }
+    ],
+    "total": 6000,
+    "paid": 6000,
+    "due": 0,
+    "status": "PAID",
+    "words": "SIX THOUSAND TAKA ONLY"
+  },
+  {
+    "id": "inv37",
+    "billNo": 730,
+    "appointmentId": "ap43",
+    "patientId": "p11",
+    "doctorId": "d1",
+    "branchId": "br-bn",
+    "date": "{{at:1@10:30}}",
+    "items": [
+      {
+        "name": "Consultation",
+        "rate": 1000,
+        "qty": 1,
+        "amount": 1000
+      }
+    ],
+    "total": 1000,
+    "paid": 1000,
+    "due": 0,
+    "status": "PAID",
+    "words": "ONE THOUSAND TAKA ONLY"
+  }
+]

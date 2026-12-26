@@ -1,0 +1,24 @@
+[
+  {
+    "id": "br-bn",
+    "code": "BN",
+    "name": "Banani",
+    "address": "House #93, Road #4, Block #B, Flat #5B, Banani, Dhaka",
+    "phones": [
+      "01601 770865",
+      "01770 770865"
+    ],
+    "active": true
+  },
+  {
+    "id": "br-dh",
+    "code": "DH",
+    "name": "Dhanmondi",
+    "address": "House #39A, Road #8, Dhanmondi, Dhaka",
+    "phones": [
+      "02-222240858",
+      "01556318055"
+    ],
+    "active": true
+  }
+]

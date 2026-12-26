@@ -1,0 +1,394 @@
+[
+  {
+    "id": "rx1",
+    "appointmentId": "ap2",
+    "patientId": "p3",
+    "doctorId": "d3",
+    "version": 1,
+    "diagnosis": "Generalised gingivitis",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-11}}T19:00:00+06:00",
+    "finalizedAt": "{{day:-11}}T19:00:00+06:00"
+  },
+  {
+    "id": "rx2",
+    "appointmentId": "ap4",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "version": 1,
+    "diagnosis": "Missing teeth, prosthodontic review",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-10}}T19:30:00+06:00",
+    "finalizedAt": "{{day:-10}}T19:30:00+06:00"
+  },
+  {
+    "id": "rx3",
+    "appointmentId": "ap6",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "version": 1,
+    "diagnosis": "Dental caries UR-6",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-10}}T20:00:00+06:00",
+    "finalizedAt": "{{day:-10}}T20:00:00+06:00"
+  },
+  {
+    "id": "rx4",
+    "appointmentId": "ap8",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "version": 1,
+    "diagnosis": "Generalised gingivitis",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-9}}T20:30:00+06:00",
+    "finalizedAt": "{{day:-9}}T20:30:00+06:00"
+  },
+  {
+    "id": "rx5",
+    "appointmentId": "ap10",
+    "patientId": "p11",
+    "doctorId": "d5",
+    "version": 1,
+    "diagnosis": "Missing teeth, prosthodontic review",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-8}}T10:30:00+06:00",
+    "finalizedAt": "{{day:-8}}T10:30:00+06:00"
+  },
+  {
+    "id": "rx6",
+    "appointmentId": "ap12",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "version": 1,
+    "diagnosis": "Dental caries UR-6",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-8}}T11:00:00+06:00",
+    "finalizedAt": "{{day:-8}}T11:00:00+06:00"
+  },
+  {
+    "id": "rx7",
+    "appointmentId": "ap14",
+    "patientId": "p3",
+    "doctorId": "d3",
+    "version": 1,
+    "diagnosis": "Generalised gingivitis",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-7}}T11:30:00+06:00",
+    "finalizedAt": "{{day:-7}}T11:30:00+06:00"
+  },
+  {
+    "id": "rx8",
+    "appointmentId": "ap16",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "version": 1,
+    "diagnosis": "Missing teeth, prosthodontic review",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-6}}T12:00:00+06:00",
+    "finalizedAt": "{{day:-6}}T12:00:00+06:00"
+  },
+  {
+    "id": "rx9",
+    "appointmentId": "ap18",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "version": 1,
+    "diagnosis": "Dental caries UR-6",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-6}}T12:30:00+06:00",
+    "finalizedAt": "{{day:-6}}T12:30:00+06:00"
+  },
+  {
+    "id": "rx10",
+    "appointmentId": "ap20",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "version": 1,
+    "diagnosis": "Generalised gingivitis",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-5}}T13:00:00+06:00",
+    "finalizedAt": "{{day:-5}}T13:00:00+06:00"
+  },
+  {
+    "id": "rx11",
+    "appointmentId": "ap24",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "version": 1,
+    "diagnosis": "Dental caries UR-6",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-4}}T17:00:00+06:00",
+    "finalizedAt": "{{day:-4}}T17:00:00+06:00"
+  },
+  {
+    "id": "rx12",
+    "appointmentId": "ap28",
+    "patientId": "p5",
+    "doctorId": "d5",
+    "version": 1,
+    "diagnosis": "Missing teeth, prosthodontic review",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-2}}T18:00:00+06:00",
+    "finalizedAt": "{{day:-2}}T18:00:00+06:00"
+  },
+  {
+    "id": "rx13",
+    "appointmentId": "ap30",
+    "patientId": "p7",
+    "doctorId": "d1",
+    "version": 1,
+    "diagnosis": "Dental caries UR-6",
+    "items": [
+      {
+        "drug": "Metronidazole 400 mg",
+        "dose": "400 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "",
+    "createdAt": "{{day:-2}}T18:30:00+06:00",
+    "finalizedAt": "{{day:-2}}T18:30:00+06:00"
+  },
+  {
+    "id": "rx14",
+    "appointmentId": "ap32",
+    "patientId": "p9",
+    "doctorId": "d3",
+    "version": 1,
+    "diagnosis": "Generalised gingivitis",
+    "items": [
+      {
+        "drug": "Amoxicillin 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "5 days",
+        "instruction": "After meals"
+      },
+      {
+        "drug": "Paracetamol 500 mg",
+        "dose": "500 mg",
+        "frequency": "1+1+1",
+        "duration": "3 days",
+        "instruction": "After meals"
+      }
+    ],
+    "advice": "Avoid hard food for 24 hours. Maintain oral hygiene.",
+    "nextVisit": "{{day:5}}",
+    "createdAt": "{{day:-1}}T19:00:00+06:00",
+    "finalizedAt": "{{day:-1}}T19:00:00+06:00"
+  }
+]

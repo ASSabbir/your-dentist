@@ -1,0 +1,26 @@
+[
+  {
+    "id": "n1",
+    "to": "Manager",
+    "text": "New booking YD-BN-{{ymd:1}}-001",
+    "at": "{{ago:1}}"
+  },
+  {
+    "id": "n2",
+    "to": "Doctor",
+    "text": "Lab report uploaded: OPG X-ray",
+    "at": "{{ago:2}}"
+  },
+  {
+    "id": "n3",
+    "to": "Admin",
+    "text": "Void request submitted",
+    "at": "{{ago:3}}"
+  },
+  {
+    "id": "n4",
+    "to": "Lab",
+    "text": "New lab order",
+    "at": "{{ago:4}}"
+  }
+]

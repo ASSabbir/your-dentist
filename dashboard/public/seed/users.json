@@ -1,0 +1,36 @@
+[
+  {
+    "id": "u-admin",
+    "name": "Admin",
+    "role": "admin"
+  },
+  {
+    "id": "u-mgr",
+    "name": "Front Desk (Banani)",
+    "role": "manager",
+    "branchId": "br-bn"
+  },
+  {
+    "id": "u-doc",
+    "name": "Dr. Mabsur",
+    "role": "doctor",
+    "doctorId": "d1"
+  },
+  {
+    "id": "u-lab",
+    "name": "Lab Operator",
+    "role": "lab"
+  },
+  {
+    "id": "u-mgr2",
+    "name": "Front Desk (Dhanmondi)",
+    "role": "manager",
+    "branchId": "br-dh"
+  },
+  {
+    "id": "u-doc2",
+    "name": "Dr. Naima",
+    "role": "doctor",
+    "doctorId": "d2"
+  }
+]

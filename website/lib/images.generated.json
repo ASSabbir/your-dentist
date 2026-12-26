@@ -1,0 +1,172 @@
+{
+  "hero-1": {
+    "id": "pxOQ-P97sA8",
+    "url": "https://images.unsplash.com/photo-1762625570087-6d98fca29531?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8MXx8bHV4dXJ5JTIwbW9kZXJuJTIwZGVudGFsJTIwY2xpbmljJTIwaW50ZXJpb3J8ZW58MXwxfHx8MTc5ODMyMTAwMHww&ixlib=rb-4.1.0",
+    "alt": "Modern waiting room with chairs and inspirational sign",
+    "color": "#f3f3f3",
+    "credit": {
+      "name": "Amy Vosters",
+      "link": "https://unsplash.com/@amyvosters?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "hero-2": {
+    "id": "47fKvu4niMk",
+    "url": "https://images.unsplash.com/photo-1674775372064-8c75d3f8c757?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGlzdCUyMGNvbnN1bHRhdGlvbiUyMHNtaWxpbmclMjBwYXRpZW50fGVufDF8MXx8fDE3OTgzMjEwMDF8MA&ixlib=rb-4.1.0",
+    "alt": "a woman is smiling while holding a toothbrush",
+    "color": "#0c2626",
+    "credit": {
+      "name": "Laurent Yasiel",
+      "link": "https://unsplash.com/@laurentyasiel?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "about-2": {
+    "id": "s10jzFKGOLs",
+    "url": "https://images.unsplash.com/photo-1551601651-71a596031b84?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGlzdCUyMGhhbmRzJTIwZGVudGFsJTIwdG9vbHMlMjBjbG9zZSUyMHVwfGVufDF8Mnx8fDE3OTgzMjEwMDN8MA&ixlib=rb-4.1.0",
+    "alt": "doctor doing surgery",
+    "color": "#597373",
+    "credit": {
+      "name": "Olga Guryanova",
+      "link": "https://unsplash.com/@designer4u?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "service-extraction": {
+    "id": "Bg81yWKZlMg",
+    "url": "https://images.unsplash.com/photo-1777331903190-341a3dd0441b?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGlzdCUyMGV4YW1pbmluZyUyMHBhdGllbnQlMjB0ZWV0aHxlbnwxfDB8fHwxNzk4MzIxMDAzfDA&ixlib=rb-4.1.0",
+    "alt": "Dentist talking to patient in a modern dental office",
+    "color": "#c0c0c0",
+    "credit": {
+      "name": "TDG Philippines",
+      "link": "https://unsplash.com/@tdgphilippines?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "service-scaling": {
+    "id": "SjybLeQF6QY",
+    "url": "https://images.unsplash.com/photo-1670250721717-889b17349fc4?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8M3x8dGVldGglMjBjbGVhbmluZyUyMGRlbnRhbCUyMGh5Z2llbmV8ZW58MXwwfHx8MTc5ODMyMTAwNHww&ixlib=rb-4.1.0",
+    "alt": "a person holding a green tube",
+    "color": "#260c0c",
+    "credit": {
+      "name": "Kamal Hoseinianzade",
+      "link": "https://unsplash.com/@teravis_sk?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "service-root-canal": {
+    "id": "5vq0bRIsqfA",
+    "url": "https://images.unsplash.com/photo-1643401142249-84ef35c123c9?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGFsJTIwdHJlYXRtZW50JTIwbWljcm9zY29wZSUyMGVuZG9kb250aWN8ZW58MXwwfHx8MTc5ODMyMTAwNXww&ixlib=rb-4.1.0",
+    "alt": "a close up of a person's mouth with a dental device attached to it",
+    "color": "#402626",
+    "credit": {
+      "name": "Ozkan Guner",
+      "link": "https://unsplash.com/@dentistozkanguner?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "service-consultation": {
+    "id": "z8BIWPwV3zo",
+    "url": "https://images.unsplash.com/photo-1681939282781-341ac4f61996?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8NHx8ZGVudGlzdCUyMGNvbnN1bHRhdGlvbiUyMHgtcmF5fGVufDF8MHx8fDE3OTgzMjEwMDZ8MA&ixlib=rb-4.1.0",
+    "alt": "a woman getting her teeth checked by a dentist",
+    "color": "#a6a6a6",
+    "credit": {
+      "name": "SoyBreno",
+      "link": "https://unsplash.com/@soybrenofotografia?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "service-default": {
+    "id": "XJptUS8nbhs",
+    "url": "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGFsJTIwY2xpbmljJTIwY2FyZXxlbnwxfDB8fHwxNzk4MzIxMDA3fDA&ixlib=rb-4.1.0",
+    "alt": "An orange dental chair with medical equipment in a bright clinical office",
+    "color": "#a6a6a6",
+    "credit": {
+      "name": "Atikah Akhtar",
+      "link": "https://unsplash.com/@atikahakhtar?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "branch-banani": {
+    "id": "YhJkERWHFnU",
+    "url": "https://images.unsplash.com/photo-1505410603994-c3ac6269711f?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8bHV4dXJ5JTIwY2xpbmljJTIwcmVjZXB0aW9uJTIwaW50ZXJpb3J8ZW58MXwwfHx8MTc5ODMyMTAwOHww&ixlib=rb-4.1.0",
+    "alt": "brown and white painted living room",
+    "color": "#d9c0a6",
+    "credit": {
+      "name": "yann maignan",
+      "link": "https://unsplash.com/@paris_interieurs?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "branch-dhanmondi": {
+    "id": "Pk-KuizxQv8",
+    "url": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?ixid=M3wxMTY5NjM0fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwY2xpbmljJTIwd2FpdGluZyUyMHJvb20lMjBkZXNpZ258ZW58MXwwfHx8MTc5ODIyNDAxMnww&ixlib=rb-4.1.0",
+    "alt": "Empty hospital corridor with benches and doors",
+    "color": "#c0c0c0",
+    "credit": {
+      "name": "Tasha Kostyuk",
+      "link": "https://unsplash.com/@tashakostyuk?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "cta-1": {
+    "id": "dznSoMtn9Ho",
+    "url": "https://images.unsplash.com/photo-1714327676412-bfb1ad061673?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8YmVhdXRpZnVsJTIwc21pbGUlMjB3aGl0ZSUyMHRlZXRofGVufDF8MHx8fDE3OTgzMjEwMDl8MA&ixlib=rb-4.1.0",
+    "alt": "a woman in a purple dress smiles at the camera",
+    "color": "#404026",
+    "credit": {
+      "name": "Lisa Marie Theck",
+      "link": "https://unsplash.com/@lisa_marie_theck?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d1": {
+    "id": "5vfc-1KQLtE",
+    "url": "https://images.unsplash.com/photo-1729162128021-f37dca3ff30d?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8MXx8bWFsZSUyMGRlbnRpc3QlMjBwb3J0cmFpdCUyMHdoaXRlJTIwY29hdHxlbnwxfDF8fHwxNzk4MzIxMDEwfDA&ixlib=rb-4.1.0",
+    "alt": "A man in a white lab coat smiles at the camera",
+    "color": "#f3f3f3",
+    "credit": {
+      "name": "Vidak",
+      "link": "https://unsplash.com/@vidak?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d2": {
+    "id": "DWrzDi4ZhRE",
+    "url": "https://images.unsplash.com/photo-1733685372841-0e8235350158?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8MXx8ZmVtYWxlJTIwZGVudGlzdCUyMHBvcnRyYWl0JTIwd2hpdGUlMjBjb2F0fGVufDF8MXx8fDE3OTgzMjEwMTF8MA&ixlib=rb-4.1.0",
+    "alt": "A woman in a white coat standing in a bathroom",
+    "color": "#d9c0a6",
+    "credit": {
+      "name": "Alexander Mass",
+      "link": "https://unsplash.com/@alexandermassph?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d3": {
+    "id": "egLL4GFlFFM",
+    "url": "https://images.unsplash.com/photo-1593636677199-11450abb6e7b?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZmVtYWxlJTIwZGVudGlzdCUyMHBvcnRyYWl0JTIwd2hpdGUlMjBjb2F0fGVufDF8MXx8fDE3OTgzMjEwMTF8MA&ixlib=rb-4.1.0",
+    "alt": "woman in white dress shirt and blue knit cap",
+    "color": "#262626",
+    "credit": {
+      "name": "MohammadReza BaBaei",
+      "link": "https://unsplash.com/@mohammadrezababaei?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d4": {
+    "id": "vIE7XtQ_5ek",
+    "url": "https://images.unsplash.com/photo-1756699280573-85c5628a4c6c?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8bWFsZSUyMGRlbnRpc3QlMjBwb3J0cmFpdCUyMHdoaXRlJTIwY29hdHxlbnwxfDF8fHwxNzk4MzIxMDEwfDA&ixlib=rb-4.1.0",
+    "alt": "A smiling man in a white lab coat stands confidently",
+    "color": "#c0c0d9",
+    "credit": {
+      "name": "SoyBreno",
+      "link": "https://unsplash.com/@soybrenofotografia?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d5": {
+    "id": "no7wWT_g9OA",
+    "url": "https://images.unsplash.com/photo-1756699279298-c89cdef354ab?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8M3x8bWFsZSUyMGRlbnRpc3QlMjBwb3J0cmFpdCUyMHdoaXRlJTIwY29hdHxlbnwxfDF8fHwxNzk4MzIxMDEwfDA&ixlib=rb-4.1.0",
+    "alt": "A smiling man in a white lab coat",
+    "color": "#d9d9f3",
+    "credit": {
+      "name": "SoyBreno",
+      "link": "https://unsplash.com/@soybrenofotografia?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "doctor-d6": {
+    "id": "RtakOBTTdvY",
+    "url": "https://images.unsplash.com/photo-1736289173074-df6009da27c9?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8M3x8ZmVtYWxlJTIwZGVudGlzdCUyMHBvcnRyYWl0JTIwd2hpdGUlMjBjb2F0fGVufDF8MXx8fDE3OTgzMjEwMTF8MA&ixlib=rb-4.1.0",
+    "alt": "A woman in a white coat is posing for a picture",
+    "color": "#f3f3f3",
+    "credit": {
+      "name": "Eros Reyes Cabrera",
+      "link": "https://unsplash.com/@eagraph?utm_source=your_dentist&utm_medium=referral"
+    }
+  }
+}

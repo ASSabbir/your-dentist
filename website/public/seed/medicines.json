@@ -1,0 +1,308 @@
+[
+ {
+  "id": "m0",
+  "name": "Amoxicillin 500 mg",
+  "active": true
+ },
+ {
+  "id": "m1",
+  "name": "Paracetamol 500 mg",
+  "active": true
+ },
+ {
+  "id": "m2",
+  "name": "Ibuprofen 400 mg",
+  "active": true
+ },
+ {
+  "id": "m3",
+  "name": "Metronidazole 400 mg",
+  "active": true
+ },
+ {
+  "id": "m4",
+  "name": "Ketorolac 10 mg",
+  "active": true
+ },
+ {
+  "id": "m5",
+  "name": "Chlorhexidine mouthwash",
+  "active": true
+ },
+ {
+  "id": "m6",
+  "name": "Paracetamol 1 g",
+  "generic": "Paracetamol",
+  "active": true
+ },
+ {
+  "id": "m7",
+  "name": "Diclofenac 50 mg",
+  "generic": "Diclofenac",
+  "active": true
+ },
+ {
+  "id": "m8",
+  "name": "Naproxen 500 mg",
+  "generic": "Naproxen",
+  "active": true
+ },
+ {
+  "id": "m9",
+  "name": "Aceclofenac 100 mg",
+  "generic": "Aceclofenac",
+  "active": true
+ },
+ {
+  "id": "m10",
+  "name": "Etoricoxib 90 mg",
+  "generic": "Etoricoxib",
+  "active": true
+ },
+ {
+  "id": "m11",
+  "name": "Amoxicillin 250 mg",
+  "generic": "Amoxicillin",
+  "active": true
+ },
+ {
+  "id": "m12",
+  "name": "Amoxicillin + Clavulanic acid 625 mg",
+  "generic": "Co-amoxiclav",
+  "active": true
+ },
+ {
+  "id": "m13",
+  "name": "Azithromycin 500 mg",
+  "generic": "Azithromycin",
+  "active": true
+ },
+ {
+  "id": "m14",
+  "name": "Cefuroxime 500 mg",
+  "generic": "Cefuroxime",
+  "active": true
+ },
+ {
+  "id": "m15",
+  "name": "Cefixime 200 mg",
+  "generic": "Cefixime",
+  "active": true
+ },
+ {
+  "id": "m16",
+  "name": "Ciprofloxacin 500 mg",
+  "generic": "Ciprofloxacin",
+  "active": true
+ },
+ {
+  "id": "m17",
+  "name": "Clindamycin 300 mg",
+  "generic": "Clindamycin",
+  "active": true
+ },
+ {
+  "id": "m18",
+  "name": "Doxycycline 100 mg",
+  "generic": "Doxycycline",
+  "active": true
+ },
+ {
+  "id": "m19",
+  "name": "Metronidazole 200 mg",
+  "generic": "Metronidazole",
+  "active": true
+ },
+ {
+  "id": "m20",
+  "name": "Tinidazole 500 mg",
+  "generic": "Tinidazole",
+  "active": true
+ },
+ {
+  "id": "m21",
+  "name": "Secnidazole 1 g",
+  "generic": "Secnidazole",
+  "active": true
+ },
+ {
+  "id": "m22",
+  "name": "Omeprazole 20 mg",
+  "generic": "Omeprazole",
+  "active": true
+ },
+ {
+  "id": "m23",
+  "name": "Esomeprazole 20 mg",
+  "generic": "Esomeprazole",
+  "active": true
+ },
+ {
+  "id": "m24",
+  "name": "Pantoprazole 40 mg",
+  "generic": "Pantoprazole",
+  "active": true
+ },
+ {
+  "id": "m25",
+  "name": "Ranitidine 150 mg",
+  "generic": "Ranitidine",
+  "active": true
+ },
+ {
+  "id": "m26",
+  "name": "Domperidone 10 mg",
+  "generic": "Domperidone",
+  "active": true
+ },
+ {
+  "id": "m27",
+  "name": "Chlorhexidine 0.2% mouthwash",
+  "generic": "Chlorhexidine",
+  "active": true
+ },
+ {
+  "id": "m28",
+  "name": "Povidone iodine mouthwash",
+  "generic": "Povidone iodine",
+  "active": true
+ },
+ {
+  "id": "m29",
+  "name": "Benzydamine mouthwash",
+  "generic": "Benzydamine",
+  "active": true
+ },
+ {
+  "id": "m30",
+  "name": "Fluoride mouthwash 0.05%",
+  "generic": "Sodium fluoride",
+  "active": true
+ },
+ {
+  "id": "m31",
+  "name": "Triamcinolone oral paste",
+  "generic": "Triamcinolone",
+  "active": true
+ },
+ {
+  "id": "m32",
+  "name": "Lidocaine 2% gel",
+  "generic": "Lidocaine",
+  "active": true
+ },
+ {
+  "id": "m33",
+  "name": "Choline salicylate gel",
+  "generic": "Choline salicylate",
+  "active": true
+ },
+ {
+  "id": "m34",
+  "name": "Clotrimazole mouth paint",
+  "generic": "Clotrimazole",
+  "active": true
+ },
+ {
+  "id": "m35",
+  "name": "Nystatin oral suspension",
+  "generic": "Nystatin",
+  "active": true
+ },
+ {
+  "id": "m36",
+  "name": "Fluconazole 150 mg",
+  "generic": "Fluconazole",
+  "active": true
+ },
+ {
+  "id": "m37",
+  "name": "Acyclovir 400 mg",
+  "generic": "Acyclovir",
+  "active": true
+ },
+ {
+  "id": "m38",
+  "name": "Cetirizine 10 mg",
+  "generic": "Cetirizine",
+  "active": true
+ },
+ {
+  "id": "m39",
+  "name": "Fexofenadine 120 mg",
+  "generic": "Fexofenadine",
+  "active": true
+ },
+ {
+  "id": "m40",
+  "name": "Prednisolone 20 mg",
+  "generic": "Prednisolone",
+  "active": true
+ },
+ {
+  "id": "m41",
+  "name": "Dexamethasone 0.5 mg",
+  "generic": "Dexamethasone",
+  "active": true
+ },
+ {
+  "id": "m42",
+  "name": "Vitamin C 500 mg",
+  "generic": "Ascorbic acid",
+  "active": true
+ },
+ {
+  "id": "m43",
+  "name": "Vitamin B complex",
+  "generic": "B complex",
+  "active": true
+ },
+ {
+  "id": "m44",
+  "name": "Calcium + Vitamin D3",
+  "generic": "Calcium",
+  "active": true
+ },
+ {
+  "id": "m45",
+  "name": "Multivitamin",
+  "generic": "Multivitamin",
+  "active": true
+ },
+ {
+  "id": "m46",
+  "name": "Tranexamic acid 500 mg",
+  "generic": "Tranexamic acid",
+  "active": true
+ },
+ {
+  "id": "m47",
+  "name": "Diazepam 5 mg",
+  "generic": "Diazepam",
+  "active": true
+ },
+ {
+  "id": "m48",
+  "name": "Pregabalin 75 mg",
+  "generic": "Pregabalin",
+  "active": true
+ },
+ {
+  "id": "m49",
+  "name": "Carbamazepine 200 mg",
+  "generic": "Carbamazepine",
+  "active": true
+ },
+ {
+  "id": "m50",
+  "name": "Desensitizing toothpaste",
+  "generic": "Potassium nitrate",
+  "active": true
+ },
+ {
+  "id": "m51",
+  "name": "Mefenamic acid 500 mg",
+  "generic": "Mefenamic acid",
+  "active": true
+ }
+]

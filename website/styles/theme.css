@@ -1,0 +1,48 @@
+/* CENTRAL THEME: change these variables to re-skin the whole website. */
+:root {
+  /* deep teal, the clinic's signature colour */
+  --brand-950: #1C398E;
+  --brand-900: #1C398E;
+  --brand-800: #1C398E;
+  --brand-700: #1C398E;
+  --brand-600: #1C398E;
+  --brand-500: #2a808c;
+  --brand-300: #8fc3c9;
+  --brand-200: #bcdadd;
+  --brand-100: #dcecee;
+  --brand-50: #f0f7f7;
+  /* champagne gold, used sparingly */
+  --gold-600: #946f35;
+  --gold-500: #b8975a;
+  --gold-400: #cbb07f;
+  --gold-200: #e8dcc2;
+  --gold-100: #f4ecda;
+  /* neutrals: warm ivory paper */
+  --ink: #0e1c20;
+  --ink-2: #2a3b40;
+  --muted: #5d6f74;
+  --line: #e6dfd2;
+  --line-soft: #eee8dc;
+  --bg: #faf8f3;
+  --bg-2: #f2ede2;
+  --card: #ffffff;
+  --accent: var(--gold-500);
+  --accent-soft: var(--gold-100);
+  /* states */
+  --ok: #1f7a55;
+  --warn: #a9741b;
+  --bad: #b4414d;
+  /* shape + rhythm (no fixed page width: everything flows with the screen) */
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-lg: 28px;
+  --gutter: clamp(1.25rem, 4.5vw, 6rem);
+  --section: clamp(4.5rem, 9vw, 9.5rem);
+  --nav-h: 78px;
+  --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
+  /* type */
+  --font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-body:
+    'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+}

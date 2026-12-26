@@ -1,0 +1,74 @@
+/* Path: styles/theme.css */
+/* CENTRAL THEME (Tailwind v4). Change a colour here and it updates utilities
+   (bg-brand-900, text-muted, border-line ...) and the older CSS classes. */
+@theme static {
+  --color-brand-950: #122660;
+  --color-brand-900: #1c398e;
+  --color-brand-800: #23449f;
+  --color-brand-700: #2c52b8;
+  --color-brand-600: #3c66cf;
+  --color-brand-500: #5b84dd;
+  --color-brand-300: #a9bfee;
+  --color-brand-200: #c9d7f5;
+  --color-brand-100: #e1e9fa;
+  --color-brand-50: #f2f5fd;
+  --color-gold-600: #946f35;
+  --color-gold-500: #b8975a;
+  --color-gold-400: #cbb07f;
+  --color-gold-200: #e8dcc2;
+  --color-gold-100: #f4ecda;
+  --color-ink: #101828;
+  --color-ink-2: #2b3550;
+  --color-muted: #5b6478;
+  --color-line: #dfe3ee;
+  --color-line-soft: #eceff6;
+  --color-bg: #f6f7fb;
+  --color-bg-2: #edf0f7;
+  --color-card: #ffffff;
+  --color-ok: #1f7a55;
+  --color-warn: #a9741b;
+  --color-bad: #b4414d;
+  --font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --font-body:
+    'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
+}
+
+:root {
+  --brand-950: var(--color-brand-950);
+  --brand-900: var(--color-brand-900);
+  --brand-800: var(--color-brand-800);
+  --brand-700: var(--color-brand-700);
+  --brand-600: var(--color-brand-600);
+  --brand-500: var(--color-brand-500);
+  --brand-300: var(--color-brand-300);
+  --brand-200: var(--color-brand-200);
+  --brand-100: var(--color-brand-100);
+  --brand-50: var(--color-brand-50);
+  --gold-600: var(--color-gold-600);
+  --gold-500: var(--color-gold-500);
+  --gold-400: var(--color-gold-400);
+  --gold-200: var(--color-gold-200);
+  --gold-100: var(--color-gold-100);
+  --ink: var(--color-ink);
+  --ink-2: var(--color-ink-2);
+  --muted: var(--color-muted);
+  --line: var(--color-line);
+  --line-soft: var(--color-line-soft);
+  --bg: var(--color-bg);
+  --bg-2: var(--color-bg-2);
+  --card: var(--color-card);
+  --ok: var(--color-ok);
+  --warn: var(--color-warn);
+  --bad: var(--color-bad);
+  --accent: var(--gold-500);
+  --accent-soft: var(--gold-100);
+  /* shape + rhythm (no fixed page width: everything flows with the screen) */
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-lg: 28px;
+  --gutter: clamp(1.25rem, 4.5vw, 6rem);
+  --section: clamp(4.5rem, 9vw, 9.5rem);
+  --nav-h: 78px;
+  --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
+}

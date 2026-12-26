@@ -1,0 +1,26 @@
+[
+  {
+    "id": "msg1",
+    "name": "Nargis Parvin",
+    "phone": "01911000111",
+    "message": "Do you do teeth whitening? What are the timings on Saturday?",
+    "at": "{{ago:5}}",
+    "handled": false
+  },
+  {
+    "id": "msg2",
+    "name": "Arif Chowdhury",
+    "phone": "01811000222",
+    "message": "I would like to book an orthodontic consultation for my daughter.",
+    "at": "{{ago:30}}",
+    "handled": false
+  },
+  {
+    "id": "msg3",
+    "name": "Lamia Haque",
+    "phone": "01711000333",
+    "message": "Thank you, my appointment went well.",
+    "at": "{{ago:60}}",
+    "handled": true
+  }
+]
