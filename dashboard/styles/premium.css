@@ -865,7 +865,7 @@ button.b {
 .signin {
   background:
     linear-gradient(rgb(12 24 64 / 0.35), rgb(12 24 64 / 0.55)),
-    url('/login-bg.jpg') center / cover no-repeat fixed,
+    url('/Mode.png') center / cover no-repeat fixed,
     var(--brand-950);
 }
 .glass {

@@ -5,7 +5,7 @@ export const IMAGE_SLOTS = {
   'hero-1': { query: 'luxury modern dental clinic interior', orientation: 'portrait' },
   'hero-2': { query: 'dentist consultation smiling patient', orientation: 'portrait' },
   'hero-3': { query: 'dental specialist team clinic', orientation: 'portrait' },
-  'about-1': { query: 'elegant dental treatment room', orientation: 'portrait' },
+    'about-1': { query: 'modern dental clinic interior', orientation: 'portrait' },
   'about-2': { query: 'dentist hands dental tools close up', orientation: 'squarish' },
   'service-extraction': { query: 'dentist examining patient teeth', orientation: 'landscape' },
   'service-scaling': { query: 'teeth cleaning dental hygiene', orientation: 'landscape' },

@@ -1,7 +1,4 @@
 /* Website styles, in the order they cascade. Colours and sizes live in theme.css. */
-@layer theme, base, components, utilities;
-@import 'tailwindcss/theme.css' layer(theme);
-@import 'tailwindcss/utilities.css' layer(utilities);
 @import './base.css';
 @import './components.css';
 @import './layout.css';
@@ -9,3 +6,5 @@
 @import './pages.css';
 @import './booking.css';
 @import './portal.css';
+@tailwind base;
+@tailwind utilities;

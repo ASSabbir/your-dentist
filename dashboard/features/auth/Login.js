@@ -11,6 +11,10 @@ const TWO_FA = ['admin', 'doctor'];
 
 const DEMO = process.env.NEXT_PUBLIC_DEMO_LOGIN === 'on';
 
+// "!" is needed where the older global CSS styles the same property.
+const FIELD =
+  'w-full !h-11 !rounded-xl !border !border-white/80 !bg-white/70 px-3.5 !text-sm text-ink shadow-inner outline-none transition hover:!border-brand-500 focus:!border-brand-700 focus:!bg-white';
+
 export function Login({ onDone }) {
   const { data: users = [] } = useQuery({ queryKey: ['users'], queryFn: store.users });
   const [email, setEmail] = useState('');
@@ -63,16 +67,16 @@ export function Login({ onDone }) {
   return (
     <div className="signin flex min-h-screen items-center justify-center p-4">
       <div
-        className={`glass flex w-full flex-col overflow-hidden rounded-3xl ${DEMO ? 'max-w-4xl md:flex-row' : 'max-w-md'}`}
+        className={`flex w-full flex-col overflow-hidden rounded-[28px] border border-white/50 bg-white/70 shadow-2xl ring-1 shadow-black/30 ring-white/30 backdrop-blur-2xl backdrop-saturate-150 ${DEMO ? 'max-w-4xl md:flex-row' : 'max-w-md'}`}
       >
-        <div className="min-w-0 flex-1 p-6 sm:p-9">
+        <div className="flex min-w-0 flex-1 flex-col justify-center p-6 sm:p-10">
           <Image
             src="/logo1.png"
             alt="Your Dentist"
             width={170}
             height={60}
             priority
-            className="mb-6 h-auto w-[180px] rounded-xl bg-white p-2"
+            className="!mb-6 h-auto w-[150px] self-start rounded-2xl bg-white/90 p-2 shadow-lg shadow-black/10"
           />
           {u ? (
             <>
@@ -118,12 +122,17 @@ export function Login({ onDone }) {
           ) : (
             <>
               <h2 className="text-3xl">Staff sign-in</h2>
-              <p className="text-muted mb-4">Use your clinic account.</p>
-              <div className="flex flex-col gap-3">
+              <p className="text-ink-2 !mt-1 !mb-6 text-sm">
+                Welcome back. Use your clinic account.
+              </p>
+              <div className="flex flex-col gap-4">
                 <div>
-                  <label htmlFor="email">E-mail</label>
+                  <label htmlFor="email" className="!mb-1.5 block">
+                    E-mail
+                  </label>
                   <input
                     id="email"
+                    className={FIELD}
                     type="email"
                     autoComplete="username"
                     value={shown}
@@ -132,9 +141,12 @@ export function Login({ onDone }) {
                   />
                 </div>
                 <div>
-                  <label htmlFor="password">Password</label>
+                  <label htmlFor="password" className="!mb-1.5 block">
+                    Password
+                  </label>
                   <input
                     id="password"
+                    className={FIELD}
                     type={DEMO ? 'text' : 'password'}
                     autoComplete="current-password"
                     value={pw}
@@ -144,17 +156,22 @@ export function Login({ onDone }) {
                 </div>
               </div>
               {err && <p className="err">{err}</p>}
-              <button className="b !mt-4 w-full" disabled={busy} onClick={login}>
-                Sign in
+              <button
+                type="button"
+                className="from-brand-900 to-brand-600 shadow-brand-900/30 !mt-6 h-11 w-full cursor-pointer rounded-xl border-0 bg-linear-to-r text-sm font-semibold !text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0 disabled:cursor-wait disabled:opacity-60"
+                disabled={busy}
+                onClick={login}
+              >
+                {busy ? 'Signing in…' : 'Sign in'}
               </button>
             </>
           )}
         </div>
 
         {DEMO && (
-          <aside className="signin-demo border-line flex-1 border-t bg-white/55 p-6 md:border-t-0 md:border-l">
+          <div className="flex-1 border-0 border-t border-solid border-white/60 bg-white/30 p-6 sm:p-8 md:border-t-0 md:border-l">
             <h3 className="text-xl">Demo accounts</h3>
-            <p className="text-muted mb-3 text-sm">
+            <p className="text-ink-2 !mt-1 !mb-4 text-sm">
               Password for all: <b>{DEMO_PASSWORD}</b>. Pick one to fill the form.
             </p>
             <div className="flex flex-col gap-2">
@@ -162,7 +179,11 @@ export function Login({ onDone }) {
                 <button
                   key={x.id}
                   type="button"
-                  className="border-line hover:border-brand-500 hover:bg-brand-50 cursor-pointer rounded-xl border bg-white px-3 py-2 text-left"
+                  className={`cursor-pointer rounded-2xl border border-solid px-4 py-2.5 text-left backdrop-blur-md transition hover:-translate-y-0.5 hover:bg-white/90 hover:shadow-lg ${
+                    shown === emailOf(x)
+                      ? 'border-brand-700 bg-white/90 shadow-md'
+                      : 'border-white/70 bg-white/50'
+                  }`}
                   onClick={() => {
                     setEmail(emailOf(x));
                     setPw(DEMO_PASSWORD);
@@ -178,7 +199,7 @@ export function Login({ onDone }) {
                 </button>
               ))}
             </div>
-          </aside>
+          </div>
         )}
       </div>
     </div>

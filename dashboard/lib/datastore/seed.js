@@ -1,3 +1,4 @@
+// Path: lib/datastore/seed.js
 // Sample data: loaded from public/seed/<key>.json the first time the app opens (see public/seed/README.txt).
 import { ALL_KEYS, EMPTY } from './defaults.js';
 import { dowD, fmtD, hasLS, K, load, save, touch } from './core.js';
@@ -38,14 +39,21 @@ let seeding = null;
 
 async function seedAll() {
   if (!hasLS()) return;
+  if (ALL_KEYS.every((key) => localStorage.getItem(K + key) !== null)) return;
+  // One bundled chunk; the per-file fetch below is only a fallback.
+  const bundle = await import('./seedBundle.js').then((m) => m.default).catch(() => ({}));
   await Promise.all(
     ALL_KEYS.map(async (key) => {
       if (localStorage.getItem(K + key) !== null) return;
       let v;
       try {
-        const r = await fetch(`/seed/${key}.json`);
-        if (!r.ok) throw new Error('no seed');
-        v = resolveTokens(await r.json());
+        let raw = bundle[key];
+        if (raw === undefined) {
+          const r = await fetch(`/seed/${key}.json`);
+          if (!r.ok) throw new Error('no seed');
+          raw = await r.json();
+        }
+        v = resolveTokens(raw);
       } catch {
         v = EMPTY(key);
       }

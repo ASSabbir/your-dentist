@@ -1,9 +1,9 @@
-
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import Image from 'next/image';
 import { useSession } from '@/lib/session';
+import { MobileMenu } from './MobileMenu';
 
 const LINKS = [
   ['/doctors', 'Doctors'],
@@ -18,6 +18,7 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const [solid, setSolid] = useState(false);
   const [path, setPath] = useState('');
+  const close = useCallback(() => setOpen(false), []);
 
   useEffect(() => {
     setPath(window.location.pathname);
@@ -41,68 +42,59 @@ export function Nav() {
   const portal = ses ? 'My portal' : 'Sign in';
 
   return (
-    <header className={`nav${solid || open ? ' solid' : ''}`}>
-      <div className="wrap nav-in">
+    <>
+      <header className={`nav${solid || open ? ' solid' : ''}`}>
+        <div className="wrap nav-in">
+          {/* Logo */}
+          <a href="/" className="logo" aria-label="Your Dentist, home">
+            <Image
+              src="/logo1.png"
+              alt="Your Dentist Logo"
+              width={200}
+              height={70}
+              priority
+              className="logo-image 0 w-auto"
+            />
+          </a>
 
-        {/* Logo */}
-        <a href="/" className="logo" aria-label="Your Dentist, home">
-          <Image
-            src="/logo.png"
-            alt="Your Dentist Logo"
-            width={180}
-            height={60}
-            priority
-            className="logo-image"
-          />
-        </a>
+          {/* Desktop links */}
+          <nav className="nav-links max-[960px]:hidden" aria-label="Primary">
+            {LINKS.map(([href, label]) => (
+              <a key={href} href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>
+                {label}
+              </a>
+            ))}
+          </nav>
 
-        {/* Navigation Links */}
-        <nav
-          id="primary-nav"
-          className={`nav-links${open ? ' open' : ''}`}
-          aria-label="Primary"
-        >
-          {LINKS.map(([href, label]) => (
-            <a
-              key={href}
-              href={href}
-              aria-current={
-                path.startsWith(href) ? 'page' : undefined
-              }
-              onClick={() => setOpen(false)}
-            >
-              {label}
+          <div className="nav-actions">
+            <a className="btn sm ghost max-[960px]:hidden" href="/patient">
+              {portal}
             </a>
-          ))}
 
-          <a className="nav-signin" href="/patient">
-            {portal}
-          </a>
-        </nav>
-
-        {/* Navigation Actions */}
-        <div className="nav-actions">
-          <a className="btn sm ghost" href="/patient">
-            {portal}
-          </a>
-
-          <button
-            className="nav-toggle"
-            aria-expanded={open}
-            aria-controls="primary-nav"
-            aria-label={open ? 'Close menu' : 'Open menu'}
-            onClick={() => setOpen(!open)}
-          >
-            <span className="sr-only">
-              {open ? 'Close menu' : 'Open menu'}
-            </span>
-            <span aria-hidden="true">
-              {open ? '✕' : '☰'}
-            </span>
-          </button>
+            {/* Hamburger */}
+            <button
+              type="button"
+              className="relative h-11 w-11 cursor-pointer rounded-full border border-solid border-[var(--line)] bg-[var(--card)] p-0 min-[961px]:hidden"
+              aria-expanded={open}
+              aria-controls="mobile-menu"
+              aria-label={open ? 'Close menu' : 'Open menu'}
+              onClick={() => setOpen(!open)}
+            >
+              {['-translate-y-1.5', '', 'translate-y-1.5'].map((offset, i) => (
+                <span
+                  key={i}
+                  aria-hidden="true"
+                  className={`absolute left-1/2 top-1/2 -ml-2.5 -mt-px h-0.5 w-5 rounded-full bg-[var(--brand-900)] transition duration-300 ${
+                    !open ? offset : i === 1 ? 'opacity-0' : i === 0 ? 'rotate-45' : '-rotate-45'
+                  }`}
+                />
+              ))}
+            </button>
+          </div>
         </div>
+      </header>
 
-      </div>
-    </header>
+      <MobileMenu open={open} onClose={close} links={LINKS} path={path} portal={portal} />
+    </>
   );
 }

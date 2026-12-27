@@ -20,10 +20,10 @@
     }
   },
   "about-2": {
-    "id": "s10jzFKGOLs",
-    "url": "https://images.unsplash.com/photo-1551601651-71a596031b84?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8Mnx8ZGVudGlzdCUyMGhhbmRzJTIwZGVudGFsJTIwdG9vbHMlMjBjbG9zZSUyMHVwfGVufDF8Mnx8fDE3OTgzMjEwMDN8MA&ixlib=rb-4.1.0",
-    "alt": "doctor doing surgery",
-    "color": "#597373",
+    "id": "nQbv2lRTnUo",
+    "url": "https://images.unsplash.com/photo-1551601651-3c989866fe70?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8MXx8ZGVudGlzdCUyMGhhbmRzJTIwZGVudGFsJTIwdG9vbHMlMjBjbG9zZSUyMHVwfGVufDF8Mnx8fDE3OTgzMjEwMDN8MA&ixlib=rb-4.1.0",
+    "alt": "surgeon wearing white mask and pink hat",
+    "color": "#264059",
     "credit": {
       "name": "Olga Guryanova",
       "link": "https://unsplash.com/@designer4u?utm_source=your_dentist&utm_medium=referral"
@@ -167,6 +167,16 @@
     "credit": {
       "name": "Eros Reyes Cabrera",
       "link": "https://unsplash.com/@eagraph?utm_source=your_dentist&utm_medium=referral"
+    }
+  },
+  "about-1": {
+    "id": "44jaETSVX2I",
+    "url": "https://images.unsplash.com/photo-1728342057953-94bfad8f0e7e?ixid=M3wxMTc2NDU0fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwZGVudGFsJTIwY2xpbmljJTIwaW50ZXJpb3J8ZW58MXwxfHx8MTc5ODM2NTM2NHww&ixlib=rb-4.1.0",
+    "alt": "A white dental chair in a room with a window",
+    "color": "#c0c0c0",
+    "credit": {
+      "name": "Katarzyna Zygnerska",
+      "link": "https://unsplash.com/@katasha?utm_source=your_dentist&utm_medium=referral"
     }
   }
 }

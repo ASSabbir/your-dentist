@@ -99,7 +99,7 @@ export function AppShell() {
             width={150}
             height={50}
             priority
-            className="h-auto w-[160px] object-contain"
+            className="h-auto w-[100px] object-contain"
           />
         </div>
         <nav className="side ">

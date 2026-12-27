@@ -1,3 +1,4 @@
+// Path: lib/datastore/staff.js
 import { base, delay, iso, load, save } from './core.js';
 import { hashPw } from './helpers.js';
 
@@ -24,9 +25,12 @@ Object.assign(base, {
     const all = load('users');
     const u = all.find((x) => x.id === userId);
     if (!u || u.active === false) throw new Error('Account not available.');
-    if (u.lockedUntil && new Date(u.lockedUntil) > new Date())
+    // Demo mode: the password shown on the sign-in page always works, even if it was changed or locked.
+    const demo = process.env.NEXT_PUBLIC_DEMO_LOGIN === 'on' && password === 'Demo@1234';
+    if (!demo && u.lockedUntil && new Date(u.lockedUntil) > new Date())
       throw new Error('Too many attempts. Try again in a few minutes.');
-    const good = u.passHash ? u.passHash === (await hashPw(password)) : password === 'Demo@1234';
+    const good =
+      demo || (u.passHash ? u.passHash === (await hashPw(password)) : password === 'Demo@1234');
     if (!good) {
       u.failed = (u.failed || 0) + 1;
       if (u.failed >= 5) {

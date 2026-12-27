@@ -339,6 +339,28 @@ export default function Booking({ title, lede, compact = false }) {
             </>
           )}
         </div>
+      {/* Help: book by phone */}
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-solid border-[var(--line)] bg-[var(--card)] p-6">
+          <div>
+            <p className="m-0 text-lg font-bold text-[var(--brand-900)]">
+              {t('Having a problem with booking?')}
+            </p>
+            <p className="note" style={{ marginTop: 4 }}>
+              {t('Call us and we will book your appointment for you.')}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a className="btn" href="/contact">
+              {t('Contact us')}
+            </a>
+            <a className="btn ghost" href="tel:+8801601770865">
+              {t('Call Banani')}
+            </a>
+            <a className="btn ghost" href="tel:+8801556318055">
+              {t('Call Dhanmondi')}
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );

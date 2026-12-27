@@ -87,65 +87,6 @@
   align-items: center;
   gap: 0.75rem;
 }
-.nav-toggle {
-  display: none;
-  width: 2.8rem;
-  height: 2.8rem;
-  place-items: center;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: var(--card);
-  color: var(--brand-900);
-  cursor: pointer;
-}
-@media (max-width: 960px) {
-  .nav-toggle {
-    display: grid;
-  }
-  .nav-links {
-    position: fixed;
-    inset: var(--nav-h) 0 0 0;
-    margin: 0;
-    padding: 2rem var(--gutter) 3rem;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    background: var(--bg);
-    overflow-y: auto;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-8px);
-    transition:
-      opacity 0.35s var(--ease),
-      transform 0.35s var(--ease),
-      visibility 0.35s;
-  }
-  .nav-links.open {
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-  }
-  .nav-links a {
-    padding: 1.1rem 0;
-    font-family: var(--font-display);
-    font-size: 2rem;
-    font-weight: 500;
-    border-bottom: 1px solid var(--line);
-    background: none;
-  }
-  .nav-actions .btn {
-    display: none;
-  }
-  .nav-links .nav-signin {
-    display: block;
-  }
-}
-@media (min-width: 961px) {
-  .nav-signin {
-    display: none;
-  }
-}
-
 /* ---------- inner pages ---------- */
 .page {
   min-height: 70vh;
